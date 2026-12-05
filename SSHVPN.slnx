@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/SSHVPN.Client.Avalonia/SSHVPN.Client.Avalonia.csproj" />
     <Project Path="src/SSHVPN.Client.Core/SSHVPN.Client.Core.csproj" />
     <Project Path="src/SSHVPN.Client.Infrastructure/SSHVPN.Client.Infrastructure.csproj" />
     <Project Path="src/SSHVPN.Client/SSHVPN.Client.csproj" />
